@@ -83,7 +83,11 @@ public class AbmCategoria extends javax.swing.JInternalFrame {
         });
         jbAltaCategoria.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jbAltaCategoriaActionPerformed(evt);
+                try {
+                    jbAltaCategoriaActionPerformed(evt);
+                } catch (Exception e) {
+                    throw new RuntimeException(e);
+                }
             }
         });
 
